@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#092e26" />
+    <meta name="description" content="A little Christmas magic. A lot of questionable singing. Spin a genre, reveal your song, and take the spotlight." />
+    <title>Xmas Karaoke Roulette</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c382e'/%3E%3Cpath d='M32 8 13 38h12L17 50h30l-8-12h12Z' fill='%23e5bd72'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"></div>
+    <div class="lights" aria-hidden="true"></div>
+    <div class="page">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Xmas Karaoke Roulette home"><span class="brand-mark" aria-hidden="true">✳</span> THE MERRY MIC <span class="brand-year">/ PARTY EDITION</span></a>
+        <button id="fullscreen" class="quiet-button" hidden><span aria-hidden="true">⛶</span> <span id="fullscreen-label">Fullscreen</span></button>
+      </header>
+      <main>
+        <div class="intro">
+          <p class="eyebrow"><span></span> GOOD COMPANY. QUESTIONABLE VOCALS. <span></span></p>
+          <h1>Xmas Karaoke <em>Roulette</em><span class="title-star" aria-hidden="true">✧</span></h1>
+          <p class="subtitle">A little festive fate. Your next big performance.</p>
+        </div>
+        <div id="notice" class="notice" hidden></div>
+        <section id="loading" class="loading-panel" aria-live="polite"><span class="loading-star" aria-hidden="true">✳</span><h2>Warming up the mic…</h2><p>Getting the songbook ready.</p></section>
+        <section id="error" class="loading-panel" hidden><span class="loading-star" aria-hidden="true">✧</span><h2 id="error-title">The songbook couldn’t load</h2><p id="error-message"></p><button id="retry" class="primary-button">Try again</button></section>
+        <div id="game" hidden>
+          <section class="game-grid" aria-label="Karaoke roulette">
+            <div class="wheel-panel">
+              <div class="section-heading"><span class="eyebrow">A SPIN OF CHRISTMAS FATE</span><span id="available-count" class="small-label"></span></div>
+              <div class="wheel-stage">
+                <div class="wheel-halo" aria-hidden="true"></div>
+                <div class="wheel-pointer" aria-hidden="true"></div>
+                <div id="wheel" class="wheel" role="img" aria-label="Genre roulette wheel"></div>
+                <div class="wheel-hub" aria-hidden="true"><span>✳</span><small>LET IT<br>SPIN</small></div>
+              </div>
+              <ul id="legend" class="legend" aria-label="Genres and remaining songs"></ul>
+              <p class="wheel-note">Every genre gets its moment. No song plays twice.</p>
+            </div>
+            <div class="round-panel">
+              <ol class="steps" aria-label="Round progress"><li id="step-1" class="active"><span>1</span> Spin</li><li id="step-2"><span>2</span> Reveal</li><li id="step-3"><span>3</span> Sing</li></ol>
+              <div id="round-content" class="round-content">
+                <div id="round-icon" class="round-icon" aria-hidden="true">✦</div>
+                <p id="round-eyebrow" class="eyebrow">THE SPOTLIGHT IS YOURS</p>
+                <h2 id="round-title">What will you<br>be singing?</h2>
+                <p id="round-description">Leave the song choice to a little Christmas magic.</p>
+                <div id="genre-badge" class="genre-badge" hidden></div>
+                <a id="song-link" class="song-link" target="_blank" rel="noopener noreferrer" hidden></a>
+                <button id="main-action" class="primary-button">Spin for a genre <span aria-hidden="true">↗</span></button>
+                <p id="action-hint" class="action-hint">One spin. One song. Your moment.</p>
+              </div>
+              <div class="round-footer"><span aria-hidden="true">✧</span> No perfect voices required. Just Christmas spirit.</div>
+            </div>
+          </section>
+          <section class="history-panel" aria-labelledby="history-title"><div class="history-heading"><div><p class="eyebrow">THE NIGHT SO FAR</p><h2 id="history-title">The setlist</h2></div><div class="history-actions"><span id="progress" class="small-label"></span><button id="reset" class="text-button">Reset game</button></div></div><ol id="history" class="history-list"></ol><p id="history-empty" class="history-empty">Your first performance starts with a spin.<span>Completed songs will appear here.</span></p></section>
+        </div>
+        <p id="announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+      </main>
+      <footer class="page-footer"><span>MADE FOR A VERY MERRY NIGHT</span><span>Pick your song here. Play it on Spotify or YouTube.</span><span aria-hidden="true">✦ &nbsp; ✧ &nbsp; ✦</span></footer>
+    </div>
+    <dialog id="reset-dialog" aria-labelledby="reset-title"><form method="dialog"><span class="dialog-star" aria-hidden="true">✳</span><h2 id="reset-title">Start the party again?</h2><p>This clears your setlist and any current round. Every song will be available again.</p><div class="dialog-actions"><button value="cancel" class="quiet-button" autofocus>Keep playing</button><button value="reset" class="primary-button">Reset game</button></div></form></dialog>
+    <div id="confetti" class="confetti" aria-hidden="true"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

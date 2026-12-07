@@ -1,0 +1,388 @@
+{
+  "genres": [
+    {
+      "id": "christmas-classics",
+      "name": "Christmas Classics",
+      "songs": [
+        {
+          "id": "christmas-classics-wham-last-christmas",
+          "title": "Last Christmas",
+          "artist": "Wham!",
+          "url": ""
+        },
+        {
+          "id": "christmas-classics-mariah-all-i-want",
+          "title": "All I Want for Christmas Is You",
+          "artist": "Mariah Carey",
+          "url": ""
+        },
+        {
+          "id": "christmas-classics-brenda-rockin",
+          "title": "Rockin’ Around the Christmas Tree",
+          "artist": "Brenda Lee",
+          "url": ""
+        },
+        {
+          "id": "christmas-classics-bobby-jingle-bell-rock",
+          "title": "Jingle Bell Rock",
+          "artist": "Bobby Helms",
+          "url": ""
+        },
+        {
+          "id": "christmas-classics-shakin-merry-christmas",
+          "title": "Merry Christmas Everyone",
+          "artist": "Shakin’ Stevens",
+          "url": ""
+        },
+        {
+          "id": "christmas-classics-slade-merry-xmas",
+          "title": "Merry Xmas Everybody",
+          "artist": "Slade",
+          "url": ""
+        },
+        {
+          "id": "christmas-classics-wizzard-wish-christmas",
+          "title": "I Wish It Could Be Christmas Everyday",
+          "artist": "Wizzard",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "pop",
+      "name": "Pop",
+      "songs": [
+        {
+          "id": "pop-abba-dancing-queen",
+          "title": "Dancing Queen",
+          "artist": "ABBA",
+          "url": ""
+        },
+        {
+          "id": "pop-taylor-shake-it-off",
+          "title": "Shake It Off",
+          "artist": "Taylor Swift",
+          "url": ""
+        },
+        {
+          "id": "pop-britney-baby-one-more-time",
+          "title": "…Baby One More Time",
+          "artist": "Britney Spears",
+          "url": ""
+        },
+        {
+          "id": "pop-katy-firework",
+          "title": "Firework",
+          "artist": "Katy Perry",
+          "url": ""
+        },
+        {
+          "id": "pop-harry-as-it-was",
+          "title": "As It Was",
+          "artist": "Harry Styles",
+          "url": ""
+        },
+        {
+          "id": "pop-dua-levitating",
+          "title": "Levitating",
+          "artist": "Dua Lipa",
+          "url": ""
+        },
+        {
+          "id": "pop-miley-flowers",
+          "title": "Flowers",
+          "artist": "Miley Cyrus",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "rock",
+      "name": "Rock",
+      "songs": [
+        {
+          "id": "rock-queen-dont-stop",
+          "title": "Don’t Stop Me Now",
+          "artist": "Queen",
+          "url": ""
+        },
+        {
+          "id": "rock-bon-jovi-livin",
+          "title": "Livin’ on a Prayer",
+          "artist": "Bon Jovi",
+          "url": ""
+        },
+        {
+          "id": "rock-killers-mr-brightside",
+          "title": "Mr. Brightside",
+          "artist": "The Killers",
+          "url": ""
+        },
+        {
+          "id": "rock-journey-dont-stop",
+          "title": "Don’t Stop Believin’",
+          "artist": "Journey",
+          "url": ""
+        },
+        {
+          "id": "rock-oasis-wonderwall",
+          "title": "Wonderwall",
+          "artist": "Oasis",
+          "url": ""
+        },
+        {
+          "id": "rock-kings-sex-on-fire",
+          "title": "Sex on Fire",
+          "artist": "Kings of Leon",
+          "url": ""
+        },
+        {
+          "id": "rock-acdc-highway",
+          "title": "Highway to Hell",
+          "artist": "AC/DC",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "eighties",
+      "name": "80s",
+      "songs": [
+        {
+          "id": "eighties-whitney-dance",
+          "title": "I Wanna Dance with Somebody (Who Loves Me)",
+          "artist": "Whitney Houston",
+          "url": ""
+        },
+        {
+          "id": "eighties-aha-take-on-me",
+          "title": "Take On Me",
+          "artist": "a-ha",
+          "url": ""
+        },
+        {
+          "id": "eighties-cyndi-girls",
+          "title": "Girls Just Want to Have Fun",
+          "artist": "Cyndi Lauper",
+          "url": ""
+        },
+        {
+          "id": "eighties-toto-africa",
+          "title": "Africa",
+          "artist": "Toto",
+          "url": ""
+        },
+        {
+          "id": "eighties-rick-never-gonna",
+          "title": "Never Gonna Give You Up",
+          "artist": "Rick Astley",
+          "url": ""
+        },
+        {
+          "id": "eighties-bonnie-total-eclipse",
+          "title": "Total Eclipse of the Heart",
+          "artist": "Bonnie Tyler",
+          "url": ""
+        },
+        {
+          "id": "eighties-human-league-dont-you",
+          "title": "Don’t You Want Me",
+          "artist": "The Human League",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "nineties",
+      "name": "90s",
+      "songs": [
+        {
+          "id": "nineties-spice-wannabe",
+          "title": "Wannabe",
+          "artist": "Spice Girls",
+          "url": ""
+        },
+        {
+          "id": "nineties-natalie-torn",
+          "title": "Torn",
+          "artist": "Natalie Imbruglia",
+          "url": ""
+        },
+        {
+          "id": "nineties-robbie-angels",
+          "title": "Angels",
+          "artist": "Robbie Williams",
+          "url": ""
+        },
+        {
+          "id": "nineties-cher-believe",
+          "title": "Believe",
+          "artist": "Cher",
+          "url": ""
+        },
+        {
+          "id": "nineties-alanis-ironic",
+          "title": "Ironic",
+          "artist": "Alanis Morissette",
+          "url": ""
+        },
+        {
+          "id": "nineties-tlc-waterfalls",
+          "title": "Waterfalls",
+          "artist": "TLC",
+          "url": ""
+        },
+        {
+          "id": "nineties-pulp-common-people",
+          "title": "Common People",
+          "artist": "Pulp",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "boy-bands",
+      "name": "Boy Bands",
+      "songs": [
+        {
+          "id": "boy-bands-backstreet-want-it",
+          "title": "I Want It That Way",
+          "artist": "Backstreet Boys",
+          "url": ""
+        },
+        {
+          "id": "boy-bands-take-that-back",
+          "title": "Back for Good",
+          "artist": "Take That",
+          "url": ""
+        },
+        {
+          "id": "boy-bands-westlife-uptown",
+          "title": "Uptown Girl",
+          "artist": "Westlife",
+          "url": ""
+        },
+        {
+          "id": "boy-bands-nsync-bye",
+          "title": "Bye Bye Bye",
+          "artist": "*NSYNC",
+          "url": ""
+        },
+        {
+          "id": "boy-bands-one-direction-beautiful",
+          "title": "What Makes You Beautiful",
+          "artist": "One Direction",
+          "url": ""
+        },
+        {
+          "id": "boy-bands-boyzone-no-matter",
+          "title": "No Matter What",
+          "artist": "Boyzone",
+          "url": ""
+        },
+        {
+          "id": "boy-bands-blue-all-rise",
+          "title": "All Rise",
+          "artist": "Blue",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "disco",
+      "name": "Disco",
+      "songs": [
+        {
+          "id": "disco-gloria-survive",
+          "title": "I Will Survive",
+          "artist": "Gloria Gaynor",
+          "url": ""
+        },
+        {
+          "id": "disco-bee-gees-stayin",
+          "title": "Stayin’ Alive",
+          "artist": "Bee Gees",
+          "url": ""
+        },
+        {
+          "id": "disco-earth-september",
+          "title": "September",
+          "artist": "Earth, Wind & Fire",
+          "url": ""
+        },
+        {
+          "id": "disco-donna-hot-stuff",
+          "title": "Hot Stuff",
+          "artist": "Donna Summer",
+          "url": ""
+        },
+        {
+          "id": "disco-chic-le-freak",
+          "title": "Le Freak",
+          "artist": "Chic",
+          "url": ""
+        },
+        {
+          "id": "disco-sister-we-are-family",
+          "title": "We Are Family",
+          "artist": "Sister Sledge",
+          "url": ""
+        },
+        {
+          "id": "disco-boney-rasputin",
+          "title": "Rasputin",
+          "artist": "Boney M.",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "big-ballads",
+      "name": "Big Ballads",
+      "songs": [
+        {
+          "id": "big-ballads-celine-my-heart",
+          "title": "My Heart Will Go On",
+          "artist": "Céline Dion",
+          "url": ""
+        },
+        {
+          "id": "big-ballads-adele-someone",
+          "title": "Someone Like You",
+          "artist": "Adele",
+          "url": ""
+        },
+        {
+          "id": "big-ballads-whitney-always-love",
+          "title": "I Will Always Love You",
+          "artist": "Whitney Houston",
+          "url": ""
+        },
+        {
+          "id": "big-ballads-meat-loaf-anything",
+          "title": "I’d Do Anything for Love (But I Won’t Do That)",
+          "artist": "Meat Loaf",
+          "url": ""
+        },
+        {
+          "id": "big-ballads-sinead-nothing",
+          "title": "Nothing Compares 2 U",
+          "artist": "Sinéad O’Connor",
+          "url": ""
+        },
+        {
+          "id": "big-ballads-elton-your-song",
+          "title": "Your Song",
+          "artist": "Elton John",
+          "url": ""
+        },
+        {
+          "id": "big-ballads-aerosmith-miss",
+          "title": "I Don’t Want to Miss a Thing",
+          "artist": "Aerosmith",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
